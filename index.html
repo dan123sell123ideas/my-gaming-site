@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Gaming Site</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🎮 My Gaming Website</h1>
+
+<p>Welcome! Play games below:</p>
+
+<a href="game.html">Play My First Game</a>
+
+</body>
+</html>
+body {
+  background-color: #111;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+}
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Click Game</title>
+</head>
+<body>
+
+<h1>Click the Button!</h1>
+<button onclick="addScore()">Click me</button>
+
+<p>Score: <span id="score">0</span></p>
+
+<script>
+let score = 0;
+
+function addScore() {
+  score++;
+  document.getElementById("score").innerText = score;
+}
+</script>
+
+</body>
+</html>
